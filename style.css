@@ -1,0 +1,38 @@
+p {
+    color: black;
+    font-size: 16px;
+}
+
+#header {
+    color: rgb(26, 23, 23);
+    background-color: rgb(56, 141, 238);
+    text-align: center;
+}
+
+.title {
+    color: rgb(60, 60, 60);
+    text-decoration: underline rgb(53, 52, 52);
+}
+
+.highlight {
+    color: rgb(54, 32, 97);
+    font-weight: bold;
+}
+
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
+
+img {
+    border: 3px solid black;
+    width: 300px;
+}
+
+a {
+    color: rgb(85, 5, 234);
+    text-decoration: underline;
+}
+
+a:hover {
+    color: rgb(98, 97, 97);
+}
